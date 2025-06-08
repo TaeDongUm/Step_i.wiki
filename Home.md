@@ -9,7 +9,7 @@
 
 # Design
 
-## ERD
+  ## ERD
 - [ERD 수정 중](https://www.erdcloud.com/p/usyYqwf93bFkmw5GW)
 
 # 도전적인 것들(처음 배우는 것, 오류사항 등)
