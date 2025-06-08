@@ -10,7 +10,7 @@
 # Design
 
 ## ERD
-- 
+- [ERD 수정 중](https://www.erdcloud.com/p/usyYqwf93bFkmw5GW)
 
 # 도전적인 것들(처음 배우는 것, 오류사항 등)
 - [도전적인 것들](https://github.com/TaeDongUm/Step_i/wiki/%EB%8F%84%EC%A0%84%EC%A0%81%EC%9D%B8-%EA%B2%83%EB%93%A4)
