@@ -7,7 +7,7 @@
 <br><br>
 
 # ✒️ Convention
-- [Github branch 전략](https://github.com/TaeDongUm/Step_i/wiki/Test)
+- [Github branch 전략](https://github.com/TaeDongUm/Step_i/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 <br><br>
 
 # 📐 Design
