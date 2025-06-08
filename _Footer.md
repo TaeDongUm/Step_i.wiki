@@ -1,1 +1,0 @@
-- https://github.com/TaeDongUm/Step_i/wiki/Test
