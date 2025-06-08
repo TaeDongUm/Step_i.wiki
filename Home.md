@@ -1,8 +1,8 @@
 # 프로젝트 개요 및 설명
 - [개요 및 설명](https://github.com/TaeDongUm/Step_i/wiki/%EC%A7%91%EC%BD%95-%EC%B1%8C%EB%A6%B0%EC%A7%80-%ED%94%8C%EB%9E%AB)
 
-# 프로젝트 목표(수정사항 및 진행상황)
-- 
+# 프로젝트 목표 (수정사항 및 진행상황)
+- [목표 (수정사항 및 진행상황)](https://github.com/TaeDongUm/Step_i/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C(%EC%88%98%EC%A0%95%EC%82%AC%ED%95%AD-%EB%B0%8F-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9))
 
 # Convention
 - [Github branch 전략](https://github.com/TaeDongUm/Step_i/wiki/Test)
